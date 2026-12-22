@@ -17,3 +17,4 @@ class ComposantVentes(ABC):
 
     @abstractmethod
     def afficher(self, indent: int = 0) -> None:
+        pass

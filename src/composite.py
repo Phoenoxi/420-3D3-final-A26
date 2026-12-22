@@ -20,14 +20,14 @@ class Composite(ComposantVentes, ABC):
 
 
     def ventes_totales(self) -> float:
-        total = 0.0
-        total +=sum(e.ventes_totales() for e in self._enfants)
-        return total
+        
+        return sum(e.ventes_totales() for e in self._enfants)
+        
 
     def nombre_transactions(self) -> int:
-        count = 0
-        count += sum(e.nombre_transactions() for e in self._enfants)
-        return
+        
+        return sum(e.nombre_transactions() for e in self._enfants)
+        
 
     def afficher(self, indent: int = 0) -> None:
         prefix = "  " * indent
